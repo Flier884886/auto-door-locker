@@ -1,0 +1,78 @@
+{
+  "name": "自动锁门装置",
+  "owner_uuid": "d64795d206344dbe944f7261d4e01b02",
+  "creator_uuid": "d64795d206344dbe944f7261d4e01b02",
+  "created_at": "2026-12-01 15:33:55",
+  "updated_at": "2026-12-01 15:33:55",
+  "modifier_uuid": "d64795d206344dbe944f7261d4e01b02",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "29e60205ff7d3979",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "ffd06f20f36aa2bb": {
+        "uuid": "ffd06f20f36aa2bb",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "ad112bef4cb486f7": {
+        "uuid": "ad112bef4cb486f7",
+        "name": "Schematic1",
+        "board": "ffd06f20f36aa2bb",
+        "source": "",
+        "version": "1796135488126",
+        "updateTime": 1796135488126
+      }
+    },
+    "sheets": {
+      "087a1d9a0fc42430": {
+        "uuid": "087a1d9a0fc42430",
+        "title": "P1",
+        "schematic_uuid": "ad112bef4cb486f7",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796135488126",
+        "updateTime": 1796135488126
+      }
+    },
+    "pcbs": {
+      "4cd76f7f3b7e7796": {
+        "uuid": "4cd76f7f3b7e7796",
+        "title": "PCB1",
+        "board": "ffd06f20f36aa2bb",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796136740253",
+        "updateTime": 1796136740253
+      }
+    },
+    "panels": {
+      "fc9a61646bd3d2e4": {
+        "uuid": "fc9a61646bd3d2e4",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "d64795d206344dbe944f7261d4e01b02"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "29e60205ff7d3979",
+    "settings": {}
+  }
+}
