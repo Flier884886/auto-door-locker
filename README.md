@@ -1,11 +1,6 @@
 # auto-door-locker · 宿舍齿轮联动自动锁门装置
 
 > 用舵机 + 齿轮联动改造宿舍门旋钮，配合 RFID 刷卡、Web 管理和夜间自动落锁，给宿舍门加一层自动化安全保障。
-
-https://img.shields.io/badge/MCU-ESP8266-green
-
-https://img.shields.io/badge/语言-C%2B%2B-blue
-
 ---
 
 📌 项目简介
